@@ -1,0 +1,54 @@
+CRITICAL - 2025-06-18 02:32:57 --> ErrorException: Undefined variable $judul
+[Method: GET, Route: jenis-laundry/tambah]
+in APPPATH\Views\jenis_laundry\tambah.php on line 6.
+ 1 APPPATH\Views\jenis_laundry\tambah.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $judul', 'C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\app\\Views\\jenis_laundry\\tambah.php', 6)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\app\\Views\\jenis_laundry\\tambah.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('jenis_laundry/tambah', [], true)
+ 5 APPPATH\Controllers\JenisLaundry.php(20): view('jenis_laundry/tambah')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\JenisLaundry->tambah()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\JenisLaundry))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-18 04:45:02 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "pelanggan/edit_pelanggan.php"
+[Method: GET, Route: pelanggan/edit/P2345]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pelanggan/edit_pelanggan.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pelanggan/edit_pelanggan', [], true)
+ 3 APPPATH\Controllers\Pelanggan.php(52): view('pelanggan/edit_pelanggan', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pelanggan->edit('P2345')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-18 08:46:37 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "pelanggan/edit_pelanggan.php"
+[Method: GET, Route: pelanggan/edit/1]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pelanggan/edit_pelanggan.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pelanggan/edit_pelanggan', [], true)
+ 3 APPPATH\Controllers\Pelanggan.php(51): view('pelanggan/edit_pelanggan', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pelanggan->edit('1')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-18 08:47:07 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "pelanggan/edit_pelanggan.php"
+[Method: GET, Route: pelanggan/edit/1]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pelanggan/edit_pelanggan.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pelanggan/edit_pelanggan', [], true)
+ 3 APPPATH\Controllers\Pelanggan.php(51): view('pelanggan/edit_pelanggan', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pelanggan->edit('1')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')

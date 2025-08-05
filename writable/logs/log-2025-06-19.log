@@ -1,0 +1,793 @@
+CRITICAL - 2025-06-19 03:17:57 --> ErrorException: Undefined variable $pelanggan
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 30.
+ 1 APPPATH\Views\pencucian\data_pencucian.php(30): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pelanggan', 'C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\app\\Views\\pencucian\\data_pencucian.php', 30)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\app\\Views\\pencucian\\data_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/data_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(14): view('pencucian/data_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 03:19:19 --> ErrorException: Undefined variable $transaksi
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 93.
+ 1 APPPATH\Views\pencucian\data_pencucian.php(93): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $transaksi', 'C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\app\\Views\\pencucian\\data_pencucian.php', 93)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\app\\Views\\pencucian\\data_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/data_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(20): view('pencucian/data_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 03:37:46 --> ErrorException: Undefined variable $transaksi
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 97.
+ 1 APPPATH\Views\pencucian\data_pencucian.php(97): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $transaksi', 'C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\app\\Views\\pencucian\\data_pencucian.php', 97)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\app\\Views\\pencucian\\data_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/data_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(20): view('pencucian/data_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 03:37:48 --> ErrorException: Undefined variable $transaksi
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 97.
+ 1 APPPATH\Views\pencucian\data_pencucian.php(97): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $transaksi', 'C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\app\\Views\\pencucian\\data_pencucian.php', 97)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\app\\Views\\pencucian\\data_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/data_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(20): view('pencucian/data_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+ERROR - 2025-06-19 03:38:54 --> mysqli_sql_exception: Table 'dblaundry.jenis' doesn't exist in C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tabelpe...', 0)
+#1 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tabelpe...')
+#2 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tabelpe...')
+#3 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tabelpe...', Array, false)
+#4 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\app\Controllers\Pencucian.php(18): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+#6 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+#7 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\rewrite.php(44): require_once('C:\\Users\\Ideapa...')
+#12 {main}
+CRITICAL - 2025-06-19 03:38:54 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'dblaundry.jenis' doesn't exist
+[Method: GET, Route: pencucian]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tabelpencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `tabelpencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `tabelpencucian`.`id_jenis`', [], false)
+ 2 APPPATH\Controllers\Pencucian.php(18): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 03:38:54 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'dblaundry.jenis' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tabelpencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `tabelpencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `tabelpencucian`.`id_jenis`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tabelpencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `tabelpencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `tabelpencucian`.`id_jenis`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tabelpencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `tabelpencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `tabelpencucian`.`id_jenis`', [], false)
+ 4 APPPATH\Controllers\Pencucian.php(18): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 03:38:54 --> [Caused by] mysqli_sql_exception: Table 'dblaundry.jenis' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tabelpencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `tabelpencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `tabelpencucian`.`id_jenis`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tabelpencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `tabelpencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `tabelpencucian`.`id_jenis`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tabelpencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `tabelpencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `tabelpencucian`.`id_jenis`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tabelpencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `tabelpencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `tabelpencucian`.`id_jenis`', [], false)
+ 5 APPPATH\Controllers\Pencucian.php(18): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 04:02:53 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "pencucian/edit_pencucian.php"
+[Method: GET, Route: pencucian/edit/PNC001]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pencucian/edit_pencucian.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/edit_pencucian', [], true)
+ 3 APPPATH\Controllers\Pencucian.php(40): view('pencucian/edit_pencucian', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->edit('PNC001')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 04:18:34 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "jenis_laundry/form_jenis.php"
+[Method: GET, Route: jenis-laundry/edit/J0001]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('jenis_laundry/form_jenis.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('jenis_laundry/form_jenis', [], true)
+ 3 APPPATH\Controllers\JenisLaundry.php(43): view('jenis_laundry/form_jenis', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\JenisLaundry->edit('J0001')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\JenisLaundry))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 04:20:09 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: jenis-laundry/edit/J0001]
+in APPPATH\Views\jenis_laundry\data_jenis.php on line 81.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('jenis_laundry/data_jenis', [], true)
+ 4 APPPATH\Controllers\JenisLaundry.php(43): view('jenis_laundry/data_jenis', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\JenisLaundry->edit('J0001')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\JenisLaundry))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 04:21:07 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: jenis-laundry/edit/J0001]
+in APPPATH\Views\jenis_laundry\data_jenis.php on line 81.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('jenis_laundry/data_jenis', [], true)
+ 4 APPPATH\Controllers\JenisLaundry.php(44): view('jenis_laundry/data_jenis', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\JenisLaundry->edit('J0001')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\JenisLaundry))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 04:22:34 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: jenis-laundry/edit/J0001]
+in APPPATH\Views\jenis_laundry\data_jenis.php on line 81.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('jenis_laundry/data_jenis', [], true)
+ 4 APPPATH\Controllers\JenisLaundry.php(44): view('jenis_laundry/data_jenis', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\JenisLaundry->edit('J0001')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\JenisLaundry))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 04:25:17 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: jenis-laundry/edit/J0001]
+in APPPATH\Views\jenis_laundry\data_jenis.php on line 81.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('jenis_laundry/data_jenis', [], true)
+ 4 APPPATH\Controllers\JenisLaundry.php(44): view('jenis_laundry/data_jenis', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\JenisLaundry->edit('J0001')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\JenisLaundry))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+ERROR - 2025-06-19 04:53:09 --> mysqli_sql_exception: Unknown column 'pencucian.id_jenis' in 'on clause' in C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(5, 0)
+#6 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\app\Controllers\Home.php(15): CodeIgniter\BaseModel->findAll(5)
+#7 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#8 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\rewrite.php(44): require_once('C:\\Users\\Ideapa...')
+#14 {main}
+CRITICAL - 2025-06-19 04:53:09 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'pencucian.id_jenis' in 'on clause'
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(5, 0)
+ 4 APPPATH\Controllers\Home.php(15): CodeIgniter\BaseModel->findAll(5)
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 04:53:09 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'pencucian.id_jenis' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(5, 0)
+ 6 APPPATH\Controllers\Home.php(15): CodeIgniter\BaseModel->findAll(5)
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 04:53:09 --> [Caused by] mysqli_sql_exception: Unknown column 'pencucian.id_jenis' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(5, 0)
+ 7 APPPATH\Controllers\Home.php(15): CodeIgniter\BaseModel->findAll(5)
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+ERROR - 2025-06-19 04:53:10 --> mysqli_sql_exception: Unknown column 'pencucian.id_jenis' in 'on clause' in C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(5, 0)
+#6 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\app\Controllers\Home.php(15): CodeIgniter\BaseModel->findAll(5)
+#7 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#8 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\rewrite.php(44): require_once('C:\\Users\\Ideapa...')
+#14 {main}
+CRITICAL - 2025-06-19 04:53:10 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'pencucian.id_jenis' in 'on clause'
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(5, 0)
+ 4 APPPATH\Controllers\Home.php(15): CodeIgniter\BaseModel->findAll(5)
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 04:53:10 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'pencucian.id_jenis' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(5, 0)
+ 6 APPPATH\Controllers\Home.php(15): CodeIgniter\BaseModel->findAll(5)
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 04:53:10 --> [Caused by] mysqli_sql_exception: Unknown column 'pencucian.id_jenis' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(5, 0)
+ 7 APPPATH\Controllers\Home.php(15): CodeIgniter\BaseModel->findAll(5)
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+ERROR - 2025-06-19 04:57:43 --> mysqli_sql_exception: Unknown column 'pencucian.id_jenis' in 'on clause' in C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(5, 0)
+#6 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\app\Controllers\Home.php(15): CodeIgniter\BaseModel->findAll(5)
+#7 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#8 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\rewrite.php(44): require_once('C:\\Users\\Ideapa...')
+#14 {main}
+CRITICAL - 2025-06-19 04:57:43 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'pencucian.id_jenis' in 'on clause'
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(5, 0)
+ 4 APPPATH\Controllers\Home.php(15): CodeIgniter\BaseModel->findAll(5)
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 04:57:43 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'pencucian.id_jenis' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(5, 0)
+ 6 APPPATH\Controllers\Home.php(15): CodeIgniter\BaseModel->findAll(5)
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 04:57:43 --> [Caused by] mysqli_sql_exception: Unknown column 'pencucian.id_jenis' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis_laundry` ON `jenis_laundry`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC
+ LIMIT 5', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(5, 0)
+ 7 APPPATH\Controllers\Home.php(15): CodeIgniter\BaseModel->findAll(5)
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+ERROR - 2025-06-19 06:58:12 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`dblaundry`.`pelanggan`, CONSTRAINT `FK_pelanggan` FOREIGN KEY (`id_pelanggan`) REFERENCES `tabelpencucian` (`id_pencucian`) ON UPDATE CASCADE) in C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pe...', 0)
+#1 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pe...')
+#2 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pe...')
+#3 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pe...', Array, false)
+#4 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\BaseModel.php(843): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\app\Controllers\Registrasi.php(26): CodeIgniter\Model->insert(Array)
+#8 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\CodeIgniter.php(933): App\Controllers\Registrasi->simpan()
+#9 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Registrasi))
+#10 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\rewrite.php(44): require_once('C:\\Users\\Ideapa...')
+#15 {main}
+CRITICAL - 2025-06-19 06:58:12 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`dblaundry`.`pelanggan`, CONSTRAINT `FK_pelanggan` FOREIGN KEY (`id_pelanggan`) REFERENCES `tabelpencucian` (`id_pencucian`) ON UPDATE CASCADE)
+[Method: POST, Route: registrasi/simpan]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pelanggan` (`id_pelanggan`, `nama_pelanggan`, `alamat_pelanggan`, `hp_pelanggan`, `username`, `password`) VALUES (:id_pelanggan:, :nama_pelanggan:, :alamat_pelanggan:, :hp_pelanggan:, :username:, :password:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\Registrasi.php(26): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Registrasi->simpan()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Registrasi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 06:58:12 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`dblaundry`.`pelanggan`, CONSTRAINT `FK_pelanggan` FOREIGN KEY (`id_pelanggan`) REFERENCES `tabelpencucian` (`id_pencucian`) ON UPDATE CASCADE)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pelanggan` (`id_pelanggan`, `nama_pelanggan`, `alamat_pelanggan`, `hp_pelanggan`, `username`, `password`) VALUES (\'P9917\', \'Yolanda\', \'Jl.Belimbing\', \'0895618061035\', \'yola\', \'123\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pelanggan` (`id_pelanggan`, `nama_pelanggan`, `alamat_pelanggan`, `hp_pelanggan`, `username`, `password`) VALUES (\'P9917\', \'Yolanda\', \'Jl.Belimbing\', \'0895618061035\', \'yola\', \'123\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pelanggan` (`id_pelanggan`, `nama_pelanggan`, `alamat_pelanggan`, `hp_pelanggan`, `username`, `password`) VALUES (:id_pelanggan:, :nama_pelanggan:, :alamat_pelanggan:, :hp_pelanggan:, :username:, :password:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\Registrasi.php(26): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Registrasi->simpan()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Registrasi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 06:58:12 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`dblaundry`.`pelanggan`, CONSTRAINT `FK_pelanggan` FOREIGN KEY (`id_pelanggan`) REFERENCES `tabelpencucian` (`id_pencucian`) ON UPDATE CASCADE)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pelanggan` (`id_pelanggan`, `nama_pelanggan`, `alamat_pelanggan`, `hp_pelanggan`, `username`, `password`) VALUES (\'P9917\', \'Yolanda\', \'Jl.Belimbing\', \'0895618061035\', \'yola\', \'123\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pelanggan` (`id_pelanggan`, `nama_pelanggan`, `alamat_pelanggan`, `hp_pelanggan`, `username`, `password`) VALUES (\'P9917\', \'Yolanda\', \'Jl.Belimbing\', \'0895618061035\', \'yola\', \'123\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pelanggan` (`id_pelanggan`, `nama_pelanggan`, `alamat_pelanggan`, `hp_pelanggan`, `username`, `password`) VALUES (\'P9917\', \'Yolanda\', \'Jl.Belimbing\', \'0895618061035\', \'yola\', \'123\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pelanggan` (`id_pelanggan`, `nama_pelanggan`, `alamat_pelanggan`, `hp_pelanggan`, `username`, `password`) VALUES (:id_pelanggan:, :nama_pelanggan:, :alamat_pelanggan:, :hp_pelanggan:, :username:, :password:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Registrasi.php(26): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Registrasi->simpan()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Registrasi))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 07:18:25 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "pencucian/edit_pencucian.php"
+[Method: GET, Route: pencucian/edit/0]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pencucian/edit_pencucian.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/edit_pencucian', [], true)
+ 3 APPPATH\Controllers\Pencucian.php(40): view('pencucian/edit_pencucian', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->edit('0')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+ERROR - 2025-06-19 07:21:11 --> mysqli_sql_exception: Duplicate entry '0' for key 'tabelpencucian.PRIMARY' in C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ta...', 0)
+#1 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ta...')
+#2 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ta...')
+#3 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ta...', Array, false)
+#4 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\BaseModel.php(843): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\app\Controllers\Pencucian.php(30): CodeIgniter\Model->insert(Array)
+#8 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\CodeIgniter.php(933): App\Controllers\Pencucian->store()
+#9 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+#10 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\rewrite.php(44): require_once('C:\\Users\\Ideapa...')
+#15 {main}
+CRITICAL - 2025-06-19 07:21:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry '0' for key 'tabelpencucian.PRIMARY'
+[Method: POST, Route: pencucian/store]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tabelpencucian` (`id_pencucian`, `tgl_masuk`, `tgl_selesai`, `id_pelanggan`, `id_jenis`, `berat_cucian`, `total_harga`, `status_cucian`) VALUES (:id_pencucian:, :tgl_masuk:, :tgl_selesai:, :id_pelanggan:, :id_jenis:, :berat_cucian:, :total_harga:, :status_cucian:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\Pencucian.php(30): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->store()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 07:21:11 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry '0' for key 'tabelpencucian.PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tabelpencucian` (`id_pencucian`, `tgl_masuk`, `tgl_selesai`, `id_pelanggan`, `id_jenis`, `berat_cucian`, `total_harga`, `status_cucian`) VALUES (\'PNC001\', \'2025-06-20\', \'\', \'4\', \'J0003\', \'3\', \'39000\', \'Proses\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tabelpencucian` (`id_pencucian`, `tgl_masuk`, `tgl_selesai`, `id_pelanggan`, `id_jenis`, `berat_cucian`, `total_harga`, `status_cucian`) VALUES (\'PNC001\', \'2025-06-20\', \'\', \'4\', \'J0003\', \'3\', \'39000\', \'Proses\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tabelpencucian` (`id_pencucian`, `tgl_masuk`, `tgl_selesai`, `id_pelanggan`, `id_jenis`, `berat_cucian`, `total_harga`, `status_cucian`) VALUES (:id_pencucian:, :tgl_masuk:, :tgl_selesai:, :id_pelanggan:, :id_jenis:, :berat_cucian:, :total_harga:, :status_cucian:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\Pencucian.php(30): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->store()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 07:21:11 --> [Caused by] mysqli_sql_exception: Duplicate entry '0' for key 'tabelpencucian.PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tabelpencucian` (`id_pencucian`, `tgl_masuk`, `tgl_selesai`, `id_pelanggan`, `id_jenis`, `berat_cucian`, `total_harga`, `status_cucian`) VALUES (\'PNC001\', \'2025-06-20\', \'\', \'4\', \'J0003\', \'3\', \'39000\', \'Proses\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tabelpencucian` (`id_pencucian`, `tgl_masuk`, `tgl_selesai`, `id_pelanggan`, `id_jenis`, `berat_cucian`, `total_harga`, `status_cucian`) VALUES (\'PNC001\', \'2025-06-20\', \'\', \'4\', \'J0003\', \'3\', \'39000\', \'Proses\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tabelpencucian` (`id_pencucian`, `tgl_masuk`, `tgl_selesai`, `id_pelanggan`, `id_jenis`, `berat_cucian`, `total_harga`, `status_cucian`) VALUES (\'PNC001\', \'2025-06-20\', \'\', \'4\', \'J0003\', \'3\', \'39000\', \'Proses\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tabelpencucian` (`id_pencucian`, `tgl_masuk`, `tgl_selesai`, `id_pelanggan`, `id_jenis`, `berat_cucian`, `total_harga`, `status_cucian`) VALUES (:id_pencucian:, :tgl_masuk:, :tgl_selesai:, :id_pelanggan:, :id_jenis:, :berat_cucian:, :total_harga:, :status_cucian:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Pencucian.php(30): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->store()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+ERROR - 2025-06-19 07:21:28 --> mysqli_sql_exception: Duplicate entry '0' for key 'tabelpencucian.PRIMARY' in C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ta...', 0)
+#1 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ta...')
+#2 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ta...')
+#3 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ta...', Array, false)
+#4 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\BaseModel.php(843): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\app\Controllers\Pencucian.php(30): CodeIgniter\Model->insert(Array)
+#8 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\CodeIgniter.php(933): App\Controllers\Pencucian->store()
+#9 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+#10 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\Ideapad Slim 3\OneDrive\Documents\sisteminformasilaundry\system\rewrite.php(44): require_once('C:\\Users\\Ideapa...')
+#15 {main}
+CRITICAL - 2025-06-19 07:21:28 --> CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry '0' for key 'tabelpencucian.PRIMARY'
+[Method: POST, Route: pencucian/store]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tabelpencucian` (`id_pencucian`, `tgl_masuk`, `tgl_selesai`, `id_pelanggan`, `id_jenis`, `berat_cucian`, `total_harga`, `status_cucian`) VALUES (:id_pencucian:, :tgl_masuk:, :tgl_selesai:, :id_pelanggan:, :id_jenis:, :berat_cucian:, :total_harga:, :status_cucian:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\Pencucian.php(30): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->store()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 07:21:28 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry '0' for key 'tabelpencucian.PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tabelpencucian` (`id_pencucian`, `tgl_masuk`, `tgl_selesai`, `id_pelanggan`, `id_jenis`, `berat_cucian`, `total_harga`, `status_cucian`) VALUES (\'PNC002\', \'2025-06-20\', \'\', \'4\', \'J0002\', \'3\', \'24000\', \'Proses\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tabelpencucian` (`id_pencucian`, `tgl_masuk`, `tgl_selesai`, `id_pelanggan`, `id_jenis`, `berat_cucian`, `total_harga`, `status_cucian`) VALUES (\'PNC002\', \'2025-06-20\', \'\', \'4\', \'J0002\', \'3\', \'24000\', \'Proses\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tabelpencucian` (`id_pencucian`, `tgl_masuk`, `tgl_selesai`, `id_pelanggan`, `id_jenis`, `berat_cucian`, `total_harga`, `status_cucian`) VALUES (:id_pencucian:, :tgl_masuk:, :tgl_selesai:, :id_pelanggan:, :id_jenis:, :berat_cucian:, :total_harga:, :status_cucian:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\Pencucian.php(30): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->store()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 07:21:28 --> [Caused by] mysqli_sql_exception: Duplicate entry '0' for key 'tabelpencucian.PRIMARY'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `tabelpencucian` (`id_pencucian`, `tgl_masuk`, `tgl_selesai`, `id_pelanggan`, `id_jenis`, `berat_cucian`, `total_harga`, `status_cucian`) VALUES (\'PNC002\', \'2025-06-20\', \'\', \'4\', \'J0002\', \'3\', \'24000\', \'Proses\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tabelpencucian` (`id_pencucian`, `tgl_masuk`, `tgl_selesai`, `id_pelanggan`, `id_jenis`, `berat_cucian`, `total_harga`, `status_cucian`) VALUES (\'PNC002\', \'2025-06-20\', \'\', \'4\', \'J0002\', \'3\', \'24000\', \'Proses\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tabelpencucian` (`id_pencucian`, `tgl_masuk`, `tgl_selesai`, `id_pelanggan`, `id_jenis`, `berat_cucian`, `total_harga`, `status_cucian`) VALUES (\'PNC002\', \'2025-06-20\', \'\', \'4\', \'J0002\', \'3\', \'24000\', \'Proses\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tabelpencucian` (`id_pencucian`, `tgl_masuk`, `tgl_selesai`, `id_pelanggan`, `id_jenis`, `berat_cucian`, `total_harga`, `status_cucian`) VALUES (:id_pencucian:, :tgl_masuk:, :tgl_selesai:, :id_pelanggan:, :id_jenis:, :berat_cucian:, :total_harga:, :status_cucian:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(843): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Pencucian.php(30): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->store()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 07:27:53 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "pencucian/edit_pencucian.php"
+[Method: GET, Route: pencucian/edit/PNC001]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pencucian/edit_pencucian.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/edit_pencucian', [], true)
+ 3 APPPATH\Controllers\Pencucian.php(40): view('pencucian/edit_pencucian', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->edit('PNC001')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 08:19:42 --> ErrorException: Undefined array key "harga"
+[Method: GET, Route: pencucian/edit/PNC001]
+in APPPATH\Views\pencucian\edit_pencucian.php on line 57.
+ 1 APPPATH\Views\pencucian\edit_pencucian.php(57): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "harga"', 'C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\app\\Views\\pencucian\\edit_pencucian.php', 57)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\app\\Views\\pencucian\\edit_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/edit_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(40): view('pencucian/edit_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->edit('PNC001')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 08:20:49 --> ErrorException: Undefined array key "harga"
+[Method: GET, Route: pencucian/edit/PNC001]
+in APPPATH\Views\pencucian\edit_pencucian.php on line 57.
+ 1 APPPATH\Views\pencucian\edit_pencucian.php(57): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "harga"', 'C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\app\\Views\\pencucian\\edit_pencucian.php', 57)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\app\\Views\\pencucian\\edit_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/edit_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(50): view('pencucian/edit_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->edit('PNC001')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')
+CRITICAL - 2025-06-19 08:52:30 --> ParseError: Unmatched '}'
+[Method: GET, Route: beranda]
+in APPPATH\Views\layout\beranda.php on line 148.
+ 1 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('layout/beranda', [], true)
+ 3 APPPATH\Controllers\Beranda.php(18): view('layout/beranda', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Beranda->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Beranda))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Ideapad Slim 3\\OneDrive\\Documents\\sisteminformasilaundry\\public\\index.php')

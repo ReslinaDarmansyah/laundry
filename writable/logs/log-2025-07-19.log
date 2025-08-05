@@ -1,0 +1,579 @@
+CRITICAL - 2025-07-19 04:06:55 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\PencucianModel::getAll
+[Method: GET, Route: pencucian]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\Pencucian.php(25): CodeIgniter\Model->__call('getAll', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 04:08:19 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "data_pencucian.php"
+[Method: GET, Route: pencucian]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('data_pencucian.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('data_pencucian', [], true)
+ 3 APPPATH\Controllers\Pencucian.php(27): view('data_pencucian', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 04:09:19 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\PencucianModel::getPencucian
+[Method: GET, Route: pencucian]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\Pencucian.php(12): CodeIgniter\Model->__call('getPencucian', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 04:10:26 --> ErrorException: Undefined variable $id_pencucian
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 40.
+ 1 APPPATH\Views\pencucian\data_pencucian.php(40): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $id_pencucian', 'D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php', 40)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/data_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(13): view('pencucian/data_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 04:15:24 --> ErrorException: Undefined variable $pelanggan
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 54.
+ 1 APPPATH\Views\pencucian\data_pencucian.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pelanggan', 'D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php', 54)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/data_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(25): view('pencucian/data_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 04:16:22 --> Error: Class "App\Models\JenisLaundryModel" not found
+[Method: GET, Route: pencucian]
+in APPPATH\Controllers\Pencucian.php on line 19.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Pencucian->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 04:17:52 --> ErrorException: Undefined variable $pencucian
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 129.
+ 1 APPPATH\Views\pencucian\data_pencucian.php(129): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pencucian', 'D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php', 129)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/data_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(35): view('pencucian/data_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 04:19:29 --> ErrorException: Undefined variable $id_pencucian
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 40.
+ 1 APPPATH\Views\pencucian\data_pencucian.php(40): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $id_pencucian', 'D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php', 40)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/data_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(31): view('pencucian/data_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+ERROR - 2025-07-19 04:21:07 --> mysqli_sql_exception: Table 'dblaundry.jenis' doesn't exist in D:\BACKUP\mrjefflaundry\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\BACKUP\mrjefflaundry\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `pencuci...', 0)
+#1 D:\BACKUP\mrjefflaundry\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pencuci...')
+#2 D:\BACKUP\mrjefflaundry\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pencuci...')
+#3 D:\BACKUP\mrjefflaundry\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pencuci...', Array, false)
+#4 D:\BACKUP\mrjefflaundry\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\BACKUP\mrjefflaundry\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\BACKUP\mrjefflaundry\app\Controllers\Pencucian.php(41): CodeIgniter\BaseModel->findAll()
+#7 D:\BACKUP\mrjefflaundry\system\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+#8 D:\BACKUP\mrjefflaundry\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+#9 D:\BACKUP\mrjefflaundry\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\BACKUP\mrjefflaundry\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\BACKUP\mrjefflaundry\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\BACKUP\mrjefflaundry\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\BACKUP\mrjefflaundry\system\rewrite.php(44): require_once('D:\\BACKUP\\mrjef...')
+#14 {main}
+CRITICAL - 2025-07-19 04:21:08 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'dblaundry.jenis' doesn't exist
+[Method: GET, Route: pencucian]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`, `jenis`.`harga`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Pencucian.php(41): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 04:21:08 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'dblaundry.jenis' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`, `jenis`.`harga`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`, `jenis`.`harga`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`, `jenis`.`harga`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Pencucian.php(41): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 04:21:08 --> [Caused by] mysqli_sql_exception: Table 'dblaundry.jenis' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `pencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`, `jenis`.`harga`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`, `jenis`.`harga`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`, `jenis`.`harga`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`, `jenis`.`harga`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `pencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `pencucian`.`id_jenis`
+ORDER BY `tgl_masuk` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Pencucian.php(41): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 04:24:40 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\PencucianModel::getPencucianWithJoin
+[Method: GET, Route: pencucian]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\Pencucian.php(14): CodeIgniter\Model->__call('getPencucianWithJoin', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 04:26:58 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\PencucianModel::getPencucianWithJoin
+[Method: GET, Route: pencucian]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\Pencucian.php(14): CodeIgniter\Model->__call('getPencucianWithJoin', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 04:31:27 --> ErrorException: Cannot declare class App\Controllers\Pencucian, because the name is already in use
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-07-19 04:34:28 --> ErrorException: Undefined variable $pelanggan
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 55.
+ 1 APPPATH\Views\pencucian\data_pencucian.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pelanggan', 'D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php', 55)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/data_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(29): view('pencucian/data_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 04:48:00 --> ErrorException: Undefined variable $pelanggan
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 55.
+ 1 APPPATH\Views\pencucian\data_pencucian.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pelanggan', 'D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php', 55)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/data_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(29): view('pencucian/data_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 04:52:03 --> ErrorException: Undefined array key "jenis"
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 125.
+ 1 APPPATH\Views\pencucian\data_pencucian.php(125): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "jenis"', 'D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php', 125)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/data_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(32): view('pencucian/data_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 05:16:08 --> ErrorException: Undefined variable $pelanggan
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 36.
+ 1 APPPATH\Views\pencucian\data_pencucian.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pelanggan', 'D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php', 36)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/data_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(29): view('pencucian/data_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 05:19:31 --> ErrorException: Undefined array key "harga"
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 117.
+ 1 APPPATH\Views\pencucian\data_pencucian.php(117): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "harga"', 'D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php', 117)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/data_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(36): view('pencucian/data_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 05:26:23 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "pencucian/cetak_nota.php"
+[Method: GET, Route: pencucian/cetak/PNC001]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('pencucian/cetak_nota.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/cetak_nota', [], true)
+ 3 APPPATH\Controllers\Pencucian.php(76): view('pencucian/cetak_nota', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->cetak('PNC001')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 05:27:02 --> ErrorException: Undefined array key "tgl_selesai"
+[Method: GET, Route: pencucian/cetak/PNC001]
+in APPPATH\Views\pencucian\cetak_nota.php on line 110.
+ 1 APPPATH\Views\pencucian\cetak_nota.php(110): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "tgl_selesai"', 'D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\cetak_nota.php', 110)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\cetak_nota.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/cetak_nota', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(76): view('pencucian/cetak_nota', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->cetak('PNC001')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 05:29:57 --> ErrorException: Undefined variable $pelanggan
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 36.
+ 1 APPPATH\Views\pencucian\data_pencucian.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pelanggan', 'D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php', 36)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/data_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(27): view('pencucian/data_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 05:29:58 --> ErrorException: Undefined variable $pelanggan
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 36.
+ 1 APPPATH\Views\pencucian\data_pencucian.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pelanggan', 'D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php', 36)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/data_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(27): view('pencucian/data_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 05:33:57 --> ErrorException: Undefined variable $pelanggan
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 36.
+ 1 APPPATH\Views\pencucian\data_pencucian.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pelanggan', 'D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php', 36)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/data_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(27): view('pencucian/data_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 05:38:42 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\PencucianModel::getAll
+[Method: GET, Route: pencucian]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\Pencucian.php(28): CodeIgniter\Model->__call('getAll', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 05:40:28 --> ErrorException: Undefined variable $jenis
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 48.
+ 1 APPPATH\Views\pencucian\data_pencucian.php(48): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $jenis', 'D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php', 48)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/data_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(32): view('pencucian/data_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 05:42:49 --> ErrorException: Undefined variable $pelanggan
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 36.
+ 1 APPPATH\Views\pencucian\data_pencucian.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pelanggan', 'D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php', 36)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/data_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(32): view('pencucian/data_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 05:47:55 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\PencucianModel::getAll
+[Method: GET, Route: pencucian]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\Pencucian.php(28): CodeIgniter\Model->__call('getAll', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 08:52:17 --> ErrorException: Undefined variable $id_pencucian
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 22.
+ 1 APPPATH\Views\pencucian\data_pencucian.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $id_pencucian', 'D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php', 22)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/data_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(28): view('pencucian/data_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 08:56:43 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\PencucianModel::getAllWithRelasi
+[Method: GET, Route: pencucian]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\Pencucian.php(13): CodeIgniter\Model->__call('getAllWithRelasi', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+ERROR - 2025-07-19 08:58:19 --> mysqli_sql_exception: Table 'dblaundry.jenis' doesn't exist in D:\BACKUP\mrjefflaundry\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\BACKUP\mrjefflaundry\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tabelpe...', 0)
+#1 D:\BACKUP\mrjefflaundry\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tabelpe...')
+#2 D:\BACKUP\mrjefflaundry\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tabelpe...')
+#3 D:\BACKUP\mrjefflaundry\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tabelpe...', Array, false)
+#4 D:\BACKUP\mrjefflaundry\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\BACKUP\mrjefflaundry\system\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\BACKUP\mrjefflaundry\app\Models\PencucianModel.php(76): CodeIgniter\BaseModel->findAll()
+#7 D:\BACKUP\mrjefflaundry\app\Controllers\Pencucian.php(13): App\Models\PencucianModel->getAllWithRelasi()
+#8 D:\BACKUP\mrjefflaundry\system\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+#9 D:\BACKUP\mrjefflaundry\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+#10 D:\BACKUP\mrjefflaundry\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\BACKUP\mrjefflaundry\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\BACKUP\mrjefflaundry\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\BACKUP\mrjefflaundry\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\BACKUP\mrjefflaundry\system\rewrite.php(44): require_once('D:\\BACKUP\\mrjef...')
+#15 {main}
+CRITICAL - 2025-07-19 08:58:20 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'dblaundry.jenis' doesn't exist
+[Method: GET, Route: pencucian]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tabelpencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`, `jenis`.`harga`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `tabelpencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `tabelpencucian`.`id_jenis`
+ORDER BY `tabelpencucian`.`id_pencucian` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\PencucianModel.php(76): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Pencucian.php(13): App\Models\PencucianModel->getAllWithRelasi()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 08:58:20 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'dblaundry.jenis' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tabelpencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`, `jenis`.`harga`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `tabelpencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `tabelpencucian`.`id_jenis`
+ORDER BY `tabelpencucian`.`id_pencucian` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tabelpencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`, `jenis`.`harga`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `tabelpencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `tabelpencucian`.`id_jenis`
+ORDER BY `tabelpencucian`.`id_pencucian` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tabelpencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`, `jenis`.`harga`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `tabelpencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `tabelpencucian`.`id_jenis`
+ORDER BY `tabelpencucian`.`id_pencucian` DESC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\PencucianModel.php(76): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Pencucian.php(13): App\Models\PencucianModel->getAllWithRelasi()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 08:58:20 --> [Caused by] mysqli_sql_exception: Table 'dblaundry.jenis' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tabelpencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`, `jenis`.`harga`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `tabelpencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `tabelpencucian`.`id_jenis`
+ORDER BY `tabelpencucian`.`id_pencucian` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tabelpencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`, `jenis`.`harga`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `tabelpencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `tabelpencucian`.`id_jenis`
+ORDER BY `tabelpencucian`.`id_pencucian` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tabelpencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`, `jenis`.`harga`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `tabelpencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `tabelpencucian`.`id_jenis`
+ORDER BY `tabelpencucian`.`id_pencucian` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tabelpencucian`.*, `pelanggan`.`nama_pelanggan`, `jenis`.`jenis`, `jenis`.`harga`
+FROM `tabelpencucian`
+JOIN `pelanggan` ON `pelanggan`.`id_pelanggan` = `tabelpencucian`.`id_pelanggan`
+JOIN `jenis` ON `jenis`.`id_jenis` = `tabelpencucian`.`id_jenis`
+ORDER BY `tabelpencucian`.`id_pencucian` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(679): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\PencucianModel.php(76): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Pencucian.php(13): App\Models\PencucianModel->getAllWithRelasi()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 09:01:22 --> ErrorException: Undefined variable $id_pencucian
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 22.
+ 1 APPPATH\Views\pencucian\data_pencucian.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $id_pencucian', 'D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php', 22)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/data_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(14): view('pencucian/data_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
+CRITICAL - 2025-07-19 09:03:58 --> ErrorException: Undefined variable $id_pencucian
+[Method: GET, Route: pencucian]
+in APPPATH\Views\pencucian\data_pencucian.php on line 22.
+ 1 APPPATH\Views\pencucian\data_pencucian.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $id_pencucian', 'D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php', 22)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\BACKUP\\mrjefflaundry\\app\\Views\\pencucian\\data_pencucian.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('pencucian/data_pencucian', [], true)
+ 5 APPPATH\Controllers\Pencucian.php(28): view('pencucian/data_pencucian', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pencucian->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pencucian))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\BACKUP\\mrjefflaundry\\public\\index.php')
